@@ -14,9 +14,9 @@ sudo yum install -y nodejs
 
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
 
-# build in 5.1 branch
+# build in 5.2 branch
 cd kibana
-git checkout 5.1
+git checkout 5.2
 
 nvm install "$(cat .node-version)"
 npm install
